@@ -1,18 +1,17 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Theme registry with four starter themes compiled to CSS variables
+
+### Removed
+- Stale .bak editor artifacts from app routes and dashboard
 
 ### Changed
-- README documentation updates
-- Dependency version updates
+- README rewritten as a plain professional reference
 
-### Fixed
-- Minor bug fixes and improvements
+## 2026-07-10
+
+### Added
+- Initial release: tenants, site renderer, dashboard, orders, payments
