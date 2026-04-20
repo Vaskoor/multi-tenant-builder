@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-20
+
+- feat: style attribute helper for inline theming
+
 ## 2026-03-30
 
 - feat: CSS variable compiler for SiteRenderer
