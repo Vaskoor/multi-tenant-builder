@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-28
+
+- fix: theme fallback to the first theme
+
 ## 2026-04-20
 
 - feat: style attribute helper for inline theming
