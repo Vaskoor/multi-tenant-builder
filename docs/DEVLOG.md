@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-06
+
+- docs: README running instructions
+
 ## 2026-04-28
 
 - fix: theme fallback to the first theme
