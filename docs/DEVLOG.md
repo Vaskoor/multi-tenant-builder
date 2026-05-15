@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-15
+
+- docs: changelog finalized
+
 ## 2026-05-06
 
 - docs: README running instructions
